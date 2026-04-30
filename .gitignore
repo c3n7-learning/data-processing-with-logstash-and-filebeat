@@ -1,0 +1,5 @@
+bin/
+.chromium
+*.zip
+*test-data*/
+.DS_Store
